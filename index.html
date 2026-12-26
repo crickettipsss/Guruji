@@ -1,9 +1,8 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <title>GURU JI</title>
 
 <style>
@@ -17,200 +16,232 @@ html,body{
   width:100%;
   height:100%;
   overflow:hidden;
-  font-family:Arial,sans-serif;
+  font-family:Arial,Helvetica,sans-serif;
 }
 
 body{
   background:
-    radial-gradient(circle at 15% 15%,#aabaff,transparent 38%),
-    radial-gradient(circle at 15% 80%,#b7f5ec,transparent 35%),
-    radial-gradient(circle at 90% 90%,#ffb6d5,transparent 35%),
-    linear-gradient(135deg,#e6eaff,#fff 55%,#f5e9ff);
+    radial-gradient(ellipse at 15% 10%,#a9baff 0%,transparent 43%),
+    radial-gradient(ellipse at 15% 75%,#b8f4eb 0%,transparent 40%),
+    radial-gradient(ellipse at 90% 90%,#f7b8d5 0%,transparent 38%),
+    linear-gradient(135deg,#e5eaff,#f8f8ff,#f2eaff);
   display:flex;
-  align-items:center;
   justify-content:center;
-  color:#10142d;
+  align-items:center;
 }
 
-.container{
+.main{
   width:100%;
   height:100%;
   max-width:600px;
-  padding:18px 22px 88px;
+  position:relative;
   display:flex;
-  flex-direction:column;
-  justify-content:center;
   align-items:center;
+  justify-content:center;
+  padding:20px 22px 120px;
 }
 
 .card{
   width:100%;
-  padding:clamp(25px,6vh,55px) 18px;
-  border-radius:40px;
-  background:rgba(255,255,255,.65);
-  border:1px solid rgba(255,255,255,.9);
-  box-shadow:0 20px 55px rgba(65,75,180,.12);
+  padding:clamp(35px,7vh,70px) 24px 42px;
+  background:rgba(255,255,255,.62);
+  border:1px solid rgba(255,255,255,.85);
+  border-radius:55px;
   text-align:center;
+  box-shadow:0 20px 60px rgba(75,80,160,.08);
 }
 
 .logo{
-  width:125px;
-  height:125px;
-  border-radius:38px;
-  background:linear-gradient(135deg,#3155f5,#8437e9);
+  width:178px;
+  height:178px;
+  max-width:32vw;
+  max-height:32vw;
+  border-radius:55px;
+  background:linear-gradient(135deg,#3156f5,#8039e9);
   display:flex;
   align-items:center;
   justify-content:center;
-  color:white;
-  font-size:45px;
+  color:#fff;
+  font-size:65px;
   font-weight:900;
-  margin:0 auto 25px;
-  box-shadow:0 15px 30px #6555ed40;
+  margin:0 auto 35px;
+  box-shadow:0 15px 35px rgba(80,70,230,.18);
 }
 
 .tag{
-  display:inline-block;
-  padding:10px 18px;
-  background:#e8eaff;
-  color:#4056a7;
-  border-radius:30px;
-  font-size:16px;
+  display:inline-flex;
+  align-items:center;
+  background:#e7eaff;
+  color:#455da8;
+  padding:12px 20px;
+  border-radius:40px;
+  font-size:20px;
   font-weight:bold;
-  margin-bottom:22px;
+  margin-bottom:30px;
 }
 
 .dot{
-  display:inline-block;
-  width:12px;
-  height:12px;
-  background:#24c987;
+  width:15px;
+  height:15px;
   border-radius:50%;
-  margin-right:7px;
+  background:#28c887;
+  margin-right:10px;
+  box-shadow:0 0 0 5px rgba(40,200,135,.13);
 }
 
 h1{
-  font-size:clamp(34px,8vw,48px);
+  font-size:clamp(38px,8vw,76px);
+  line-height:1.16;
+  letter-spacing:-2px;
   font-weight:900;
-  line-height:1.15;
-  letter-spacing:-1.5px;
-  margin-bottom:15px;
+  color:#11152d;
 }
 
 .gradient{
-  background:linear-gradient(90deg,#3155f5,#c02ee9);
+  background:linear-gradient(90deg,#3155f5,#c02ce9);
   -webkit-background-clip:text;
   background-clip:text;
   color:transparent;
 }
 
 .subtitle{
-  font-size:17px;
-  color:#555d72;
-  margin-bottom:38px;
+  font-size:clamp(17px,3.5vw,29px);
+  color:#596176;
+  margin-top:20px;
+  margin-bottom:48px;
 }
 
 .join{
   width:100%;
-  min-height:72px;
+  min-height:105px;
+  border-radius:35px;
+  background:linear-gradient(100deg,#3155f5,#673cf2);
+  color:#fff;
   display:flex;
-  justify-content:center;
   align-items:center;
-  gap:15px;
-  background:linear-gradient(100deg,#3155f5,#663af2);
-  border-radius:25px;
-  color:white;
-  font-size:22px;
-  font-weight:bold;
+  justify-content:center;
+  gap:20px;
   text-decoration:none;
-  box-shadow:0 12px 25px #5148e650;
+  font-size:29px;
+  font-weight:bold;
+  box-shadow:0 15px 30px rgba(70,65,220,.22);
 }
 
 .telegram{
-  width:30px;
-  height:30px;
-  background:white;
+  width:35px;
+  height:35px;
   border-radius:50%;
-  color:#4263dc;
+  background:#fff;
+  color:#4262dc;
   display:flex;
   align-items:center;
   justify-content:center;
-  font-size:17px;
+  font-size:20px;
 }
 
 .footer{
-  width:100%;
+  position:absolute;
+  bottom:115px;
+  left:20px;
+  right:20px;
   text-align:center;
-  margin-top:clamp(30px,8vh,75px);
-  color:#788096;
-  font-size:14px;
+  color:#858ba0;
+  font-size:clamp(12px,2.8vw,22px);
   line-height:1.7;
 }
 
 .links{
   display:flex;
   justify-content:center;
-  gap:16px;
+  gap:25px;
   flex-wrap:wrap;
-  margin-top:12px;
+  margin-top:15px;
 }
 
 .links a{
-  color:#50566c;
+  color:#555b70;
   text-decoration:underline;
 }
 
-.copyright{
+.copy{
   margin-top:8px;
 }
 
 .bottom{
   position:fixed;
-  bottom:15px;
   left:50%;
   transform:translateX(-50%);
-  width:calc(100% - 32px);
+  bottom:15px;
+  width:calc(100% - 36px);
   max-width:560px;
-  z-index:10;
+  z-index:5;
 }
 
-@media(max-height:700px){
-  .container{padding-top:8px;padding-bottom:78px}
-  .card{padding:18px 15px;border-radius:30px}
-  .logo{width:75px;height:75px;font-size:30px;border-radius:25px;margin-bottom:12px}
-  .tag{margin-bottom:12px;padding:7px 14px}
-  h1{font-size:34px;margin-bottom:8px}
-  .subtitle{margin-bottom:18px;font-size:15px}
-  .join{min-height:55px;font-size:19px}
-  .footer{margin-top:18px;font-size:12px}
-  .links{margin-top:5px;gap:12px}
+.bottom .join{
+  min-height:85px;
+}
+
+.powered{
+  position:absolute;
+  right:0;
+  bottom:-5px;
+  background:#202337;
+  color:white;
+  border-radius:30px;
+  padding:8px 16px;
+  font-size:15px;
+}
+
+@media(max-height:850px){
+  .card{padding:25px 20px 30px;border-radius:38px}
+  .logo{width:110px;height:110px;border-radius:36px;font-size:43px;margin-bottom:20px}
+  .tag{font-size:15px;padding:9px 16px;margin-bottom:20px}
+  h1{font-size:clamp(35px,7vw,52px)}
+  .subtitle{margin-top:12px;margin-bottom:28px}
+  .join{min-height:70px;font-size:22px;border-radius:25px}
+  .footer{bottom:105px}
+  .bottom .join{min-height:65px}
+}
+
+@media(max-height:650px){
+  .main{padding-bottom:95px}
+  .card{padding:15px}
+  .logo{width:65px;height:65px;font-size:28px;margin-bottom:10px}
+  .tag{margin-bottom:10px;padding:6px 12px}
+  h1{font-size:30px}
+  .subtitle{margin:8px 0 14px}
+  .join{min-height:48px;font-size:18px}
+  .footer{bottom:85px;font-size:11px}
+  .links{gap:12px;margin-top:5px}
+  .bottom .join{min-height:48px}
+  .powered{font-size:11px;padding:5px 10px}
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<div class="main">
 
   <div class="card">
 
     <div class="logo">GJ</div>
 
     <div class="tag">
-      <span class="dot"></span>Telegram channel
+      <span class="dot"></span>
+      Telegram channel
     </div>
 
     <h1>
       GURU JI<br>
-      <span class="gradient">Cricket Special</span>
+      <span class="gradient">Bigbash Special</span>
     </h1>
 
     <p class="subtitle">
       Cricket analysis, ek hi jagah.
     </p>
 
-    <a class="join"
-       href="https://t.me/+FA5nKgU-nLE4MzZl"
-       target="_blank">
+    <a class="join" href="https://t.me/+FA5nKgU-nLE4MzZl" target="_blank">
       <span class="telegram">➤</span>
       Join Channel
     </a>
@@ -218,10 +249,8 @@ h1{
   </div>
 
   <div class="footer">
-
-    Sirf cricket analysis aur entertainment ke liye.
-    Betting promote nahi karte, koi result guarantee nahi.
-    18+ only.
+    Sirf cricket analysis aur entertainment ke liye. Betting promote nahi
+    karte, koi result guarantee nahi. 18+ only.
 
     <div class="links">
       <a href="#">Privacy</a>
@@ -231,22 +260,19 @@ h1{
       <a href="#">About</a>
     </div>
 
-    <div class="copyright">
-      © 2026 GURU JI
-    </div>
-
+    <div class="copy">© 2026 GURU JI</div>
   </div>
 
 </div>
 
 <div class="bottom">
-  <a class="join"
-     href="https://t.me/+FA5nKgU-nLE4MzZl"
-     target="_blank">
+  <a class="join" href="https://t.me/+FA5nKgU-nLE4MzZl" target="_blank">
     <span class="telegram">➤</span>
     Join Channel
   </a>
+  <div class="powered">⚡ Powered by TGTrack</div>
 </div>
 
 </body>
 </html>
+
